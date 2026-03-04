@@ -12,8 +12,10 @@
 
 ## Документация:
 1. Диаграмма классов сервер
-2. Диаграмма классов клиент
-3. UseCase диаграмма
+
+![](https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/diargamma/Диаграмма_сервера.png?raw=true)
+
+2. UseCase диаграмма
 
 ![](https://raw.githubusercontent.com/lububu-ai/DreamTeam/67e204487bbdae80c60808f5136c84c41f971624/diargamma/UseCase%20диаграмма.png)
 
@@ -24,4 +26,4 @@
 3. Сервер. Обрабатывать запросы (parse + заглушки остальных функций) - Мусихин Глеб
 4. Сервер несколько клиентов - Филатов Андрей
 5. Диаграмма классов для сервера и клиента - Семенец Екатерина
-6. UseCase - Семенец Екатерина
+6. UseCase диаграмма - Семенец Екатерина
