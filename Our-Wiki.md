@@ -13,7 +13,7 @@
 ## Документация:
 1. Диаграмма классов сервер
 2. Диаграмма классов клиент
-3. UseCase диаграмма
+3. ![UseCase диаграмма](https://drive.google.com/file/d/1asOCnZ5le3exxeZbdr2_dEjWpHj-vC1n/view?usp=sharing)
 
 ## Ход работы: 
 ### 26.02 - 05.03:
