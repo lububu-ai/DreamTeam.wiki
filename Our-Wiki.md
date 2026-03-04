@@ -15,6 +15,8 @@
 2. Диаграмма классов клиент
 3. UseCase диаграмма
 
+![](https://raw.githubusercontent.com/lububu-ai/DreamTeam/67e204487bbdae80c60808f5136c84c41f971624/diargamma/UseCase%20диаграмма.png)
+
 ## Ход работы: 
 ### 26.02 - 05.03:
 1. Структура Git. Описание и картинка. Созданы ветки - Шилова Любовь
