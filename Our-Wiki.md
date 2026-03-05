@@ -13,11 +13,11 @@
 ## Документация:
 1. Диаграмма классов сервер
 
-![](https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/diargamma/Диаграмма_сервера.png?raw=true)
+![](https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/diargamma/Class_diagram.drawio.png)
 
 2. UseCase диаграмма
 
-![](https://raw.githubusercontent.com/lububu-ai/DreamTeam/67e204487bbdae80c60808f5136c84c41f971624/diargamma/UseCase%20диаграмма.png)
+![](https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/diargamma/Use-Case.drawio.png)
 
 ## Ход работы: 
 ### 26.02 - 05.03:
