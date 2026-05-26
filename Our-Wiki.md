@@ -27,6 +27,14 @@
 
 ![](https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/diargamma/Use-Case.drawio.png)
 
+## Стратегия тестирования
+
+https://docs.google.com/spreadsheets/d/1KTmrz0JGBGxEmD9mhkWz2XTxx_dNLPhw/edit?usp=sharing&ouid=105129391216051132082&rtpof=true&sd=true
+
+## Cпецификация требований
+
+https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/Спецификация_требований_TextFilter.docx
+
 ## Ход работы: 
 ### 26.02 - 05.03:
 1. Структура Git. Описание и картинка. Созданы ветки - Шилова Любовь
