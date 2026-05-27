@@ -29,11 +29,11 @@
 
 ## Стратегия тестирования
 
-https://docs.google.com/spreadsheets/d/1KTmrz0JGBGxEmD9mhkWz2XTxx_dNLPhw/edit?usp=sharing&ouid=105129391216051132082&rtpof=true&sd=true
+https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/Стратегия%20тестирования.xlsx
 
 ## Cпецификация требований
 
-https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/Спецификация_требований_TextFilter.docx
+https://github.com/lububu-ai/DreamTeam/blob/Documents_SemenetsEkaterina/Спецификация_требований.docx
 
 ## Ход работы: 
 ### 26.02 - 05.03:
